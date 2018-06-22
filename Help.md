@@ -1,0 +1,8 @@
+If you have questions concerning our SDK, feel free to get in touch with us through:
+
+* [Slack](https://hexonet-sdk.slack.com)
+* The listed developers in the project [README](https://github.com/hexonet/java-sdk#readme)
+* our Support, [see](https://www.hexonet.net/contact)
+
+Please file Bugs / Issues / Problems as [new github issue](https://github.com/hexonet/java-sdk/issues/new) to us.
+Please read our [contributing guidelines](https://github.com/hexonet/java-sdk/blob/master/CONTRIBUTING.md) first and use the search to check if this is already a known issue.
