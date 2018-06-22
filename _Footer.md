@@ -7,3 +7,4 @@ Be sure to read the [CONTRIBUTING](https://github.com/hexonet/java-sdk/blob/mast
 guidelines before reporting a new issue or open a pull request (PR).
 
 If you have any questions about the usage or want to share some information, please open a [new github issue](https://github.com/hexonet/java-sdk/issues/new) and address this directly to us.
+Alternatively you may contact us directly via [Slack](https://hexonet-sdk.slack.com).
