@@ -1,0 +1,1 @@
+Have an eye on the generated [API Documentation](https://rawgit.com/hexonet/java-sdk/master/target/site/apidocs/net/hexonet/apiconnector/package-summary.html) that is included in this repository.
