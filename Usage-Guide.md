@@ -31,6 +31,9 @@ See our demonstration app which you can find [here](https://github.com/hexonet/j
 All you need is in general covered in our [README.md](https://github.com/hexonet/java-sdk/blob/master/README.md).
 If there are further question or if you have trouble to integrate our module, feel free to get in [contact](https://github.com/hexonet/java-sdk/wiki/Help) with us.
 
+# Using Maven
+Build the current stable JAR archive by executing mvn package. The archive can be found in subfolder "target". Import the archive manually in your project.
+
 # Examples
 
 ## Session based API Communication
