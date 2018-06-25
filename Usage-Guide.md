@@ -36,6 +36,8 @@ Build the current stable JAR archive by executing mvn package. The archive can b
 
 # Examples
 
+Please have an eye on our [official backend API documentation](https://github.com/hexonet/hexonet-api-documentation/tree/master/API). Here you can find information on available Commands and their response data.
+
 ## Session based API Communication
 
 ```java
