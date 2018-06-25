@@ -1,2 +1,2 @@
-All you need is in general covered in our [https://github.com/hexonet/java-sdk/blob/master/README.md](README.md).
+All you need is in general covered in our [README.md](https://github.com/hexonet/java-sdk/blob/master/README.md).
 If there are further question or if you have trouble to integrate our module, feel free to get in [contact](https://github.com/hexonet/java-sdk/wiki/Help) with us.
