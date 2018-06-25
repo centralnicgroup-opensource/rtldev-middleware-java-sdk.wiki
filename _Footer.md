@@ -2,7 +2,6 @@ The SDK's wiki and [README](https://github.com/hexonet/java-sdk/#readme) documen
 lot of information, please take your time and read these instructions carefully.
 
 We provide [detailed changes for each release](https://github.com/hexonet/java-sdk/releases).
-
 Be sure to read the [CONTRIBUTING](https://github.com/hexonet/java-sdk/blob/master/CONTRIBUTING.md)
 guidelines before reporting a new issue or open a pull request (PR).
 
