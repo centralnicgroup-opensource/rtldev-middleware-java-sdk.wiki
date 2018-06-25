@@ -13,7 +13,11 @@ We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with inst
 * commit and push it to remote
 * open a pull request (PR)
 
-**We care then about the rest** - no need to worry about things like building current realease and versioning. You can stop here. The below sections are just for our reference.
+**We care then about the rest** - no need to worry about things like building current realease and versioning. 
+
+*You can stop here.*
+
+The below sections are just for our reference.
 TIA for your PR and thus for your support of this project. As we have further SDKs in other languages, it might take a bit of time to check if we can role out that PR as we want to keep all our SDKs aligned.
 
 ## Build current release
