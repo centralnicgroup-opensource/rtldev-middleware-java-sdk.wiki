@@ -28,7 +28,6 @@ You'll find anything you need in subfolder "target". Read [Maven - Getting start
 ## Versioning
 
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://gihub.com/hexonet/java-sdk/tags).
-Prepare and Release a new version can be done as described [here in the maven documentation](http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html).
 
 ## Release a new Version and Deploy
 
