@@ -31,6 +31,10 @@ We use [SemVer](http://semver.org/) for versioning. For the versions available, 
 
 ## Release a new Version and Deploy
 
+Please read [this article](https://central.sonatype.org/pages/apache-maven.html) on how to release a new snapshot/stable release to the OSSRH (maven central repository).
+
+This covers, what follows below.
+
 In case your development has reached a status that can be released under a new version (-> PR), merge the changes and then run the following steps:
 `mvn release:prepare`
 `mvn release:perform`
