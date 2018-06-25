@@ -2,9 +2,9 @@ Please read our [Contributing guide lines](https://github.com/hexonet/java-sdk/b
 
 ## Requirements
 
-Installed Maven on OS-side.
+Installed [Maven](https://maven.apache.org/) on OS-side.
 
-We suggest to use Visual Studio Code with installed plugins for Java Development described [here](https://code.visualstudio.com/docs/languages/java). But if you prefer any other IDE / Editor, it is fine.
+We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for Java Development described [here](https://code.visualstudio.com/docs/languages/java). But if you prefer any other IDE / Editor, it is fine.
 
 ## Pull Request (PR) Procedure
 * fork our project and create a new branch. Alternative: create a new branch in our project directly.
