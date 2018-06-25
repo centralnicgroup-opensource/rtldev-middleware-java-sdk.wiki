@@ -1,6 +1,7 @@
 If you have questions concerning our SDK, feel free to get in touch with us through:
 
 * [Slack](https://hexonet-sdk.slack.com)
+* [Stack Overflow](https://stackoverflow.com/questions/tagged/java-sdk)
 * The listed developers in the project [README](https://github.com/hexonet/java-sdk#readme)
 * our Support, [see](https://www.hexonet.net/contact)
 
