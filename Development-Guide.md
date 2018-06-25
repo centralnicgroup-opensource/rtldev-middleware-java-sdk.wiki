@@ -25,6 +25,11 @@ TIA for your PR and thus for your support of this project. As we have further SD
 Build the JAR package of the current version by `mvn package`. To only build the sources, use `mvn compile`.
 You'll find anything you need in subfolder "target". Read [Maven - Getting started](https://maven.apache.org/guides/getting-started/index.html) for more details.
 
+## Versioning
+
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://gihub.com/hexonet/java-sdk/tags).
+Prepare and Release a new version can be done as described [here in the maven documentation](http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html).
+
 ## Release a new Version and Deploy
 
 In case your development has reached a status that can be released under a new version (-> PR), merge the changes and then run the following steps:
