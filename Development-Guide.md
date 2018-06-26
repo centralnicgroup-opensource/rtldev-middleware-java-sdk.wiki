@@ -37,12 +37,14 @@ This covers the below more detailed.
 ### Perform a Release Deployment
 
 In case your development has reached a status that can be released under a new version (-> PR), merge the changes and then run the following steps:
-`mvn release:prepare`
-`mvn release:perform`
+```bash
+mvn release:prepare
+mvn release:perform
+```
 
-Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available.
+Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available. This takes about 40 minutes because files will be signed before they are uploaded.
 
 ### Perform a Snapshot Release Deployment
 
 Nothing special. Use `mvn clean deploy` to get a snapshot version build and uploaded to the OSSRH.
-Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available.
+Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available. This takes about 40 minutes because files will be signed before they are uploaded.
