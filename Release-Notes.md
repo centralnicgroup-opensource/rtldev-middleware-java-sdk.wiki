@@ -1,1 +1,1 @@
-Have an eye on [this](https://github.com/hexonet/java-sdk/tags) page or the auto-generated [changelog](https://github.com/hexonet/java-sdk/blob/master/CHANGELOG.md).
+Have an eye on [this](https://github.com/hexonet/java-sdk/releases) page or the auto-generated [changelog](https://github.com/hexonet/java-sdk/blob/master/CHANGELOG.md).
