@@ -29,24 +29,20 @@ You'll find anything you need in subfolder "target". Read [Maven - Getting start
 
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://gihub.com/hexonet/java-sdk/tags).
 
-## Release a new Version and Deploy
+## Releasing
 
 Please read [this article](https://central.sonatype.org/pages/apache-maven.html) on how to release a new snapshot/stable release to the OSSRH (maven central repository).
+This covers the below more detailed.
 
-This covers, what follows below.
+### Perform a Release Deployment
 
 In case your development has reached a status that can be released under a new version (-> PR), merge the changes and then run the following steps:
 `mvn release:prepare`
 `mvn release:perform`
 
-NOTE:
-Run goal `release:perform` only in case goal `release:prepare` succeeds. If not you need to fix the issue(s) and restart the process by `mvn release:prepare -Dresume=false` or `mvn release:clean release:prepare` instead.
-In some cases this won't help and you need first to trigger goal `release:rollback`, then to fix the issue and then to start from scratch with the above goals.
-If this runs still in an error, well rollback and set a new version manually by e.g. `mvn versions:set -DnewVersion=1.2.0-SNAPSHOT` and then merge the changes before restarting the above goals.
+Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available.
 
-Packages can be found in the appropriate version subfolder in "/tmp/net/hexonet/apiconnector/" or in project's subfolder "target". This includes JAR and md5/sha1 files for compiled files, source files, javadoc in the tmp folder.
+### Perform a Snapshot Release Deployment
 
-### Snapshot Release
-
-Nothing special. Use `mvn deploy` to get a development / snapshot version build.
-Packages can be found in the appropriate version subfolder in "/tmp/net/hexonet/apiconnector/" or in project's subfolder "target". This includes JAR and md5/sha1 files for compiled files, source files, javadoc in the tmp folder.
+Nothing special. Use `mvn clean deploy` to get a snapshot version build and uploaded to the OSSRH.
+Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available.
