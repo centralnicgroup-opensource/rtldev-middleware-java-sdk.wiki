@@ -42,12 +42,12 @@ mvn release:prepare
 mvn release:perform
 ```
 
-Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available. This takes about 40 minutes because files will be signed before they are uploaded.
+Packages are *signed* uploaded to the maven central registry which takes about 40 mintues. Ask your repository manager to close and release that upload to make it public available.
 
 ### Perform a Snapshot Release Deployment
 
 Nothing special. Use `mvn clean deploy` to get a snapshot version build and uploaded to the OSSRH.
-Packages are uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available. This takes about 40 minutes because files will be signed before they are uploaded.
+Packages are *unsigned* uploaded to the maven central registry.
 
 ### OSSRH paths
 * Download snapshot and release artifacts from [group](https://oss.sonatype.org/content/groups/public/net/hexonet/apiconnector/java-sdk/)
