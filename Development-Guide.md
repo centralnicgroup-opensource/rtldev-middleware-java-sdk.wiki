@@ -27,7 +27,7 @@ You'll find anything you need in subfolder "target". Read [Maven - Getting start
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://gihub.com/hexonet/java-sdk/tags).
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/hexonet/java-sdk/tags).
 
 ## Releasing
 
