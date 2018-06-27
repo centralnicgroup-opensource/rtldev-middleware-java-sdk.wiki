@@ -41,10 +41,8 @@ In case your development has reached a status that can be released under a new v
 mvn release:prepare
 mvn release:perform
 ```
-NOTE: Since Maven v3, multi-threading is available and can be used by `mvn -T 1C ...` (one thread / cpu core).
-I have not tried this out, but worth a try to speed up file signing and deployment.
 
-Packages are *signed* uploaded to the maven central registry which takes about 40 mintues. Ask your repository manager to close and release that upload to make it public available.
+Packages are *signed* uploaded to the maven central registry. Ask your repository manager to close and release that upload to make it public available.
 
 ### Perform a Snapshot Release Deployment
 
@@ -54,3 +52,11 @@ Packages are *unsigned* uploaded to the maven central registry.
 ### OSSRH paths
 * Download snapshot and release artifacts from [group](https://oss.sonatype.org/content/groups/public/net/hexonet/apiconnector/java-sdk/)
 * Download snapshot, release and staged artifacts from [staging group](https://oss.sonatype.org/content/groups/staging/net/hexonet/apiconnector/java-sdk/)
+
+## Version Check
+Use
+```bash
+mvn versions:display-plugin-updates
+mvn versions:display-dependency-updates
+```
+Please update versions manually.
