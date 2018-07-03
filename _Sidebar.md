@@ -7,7 +7,7 @@
 * [HEXONET Backend API Documentation](https://github.com/hexonet/hexonet-api-documentation/tree/master/API)
 * [Release Notes](https://github.com/hexonet/java-sdk/wiki/Release-Notes)
 
-### Contact us
+### Contact Us
 * [Slack](https://hexonet-sdk.slack.com)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/java-sdk)
 * [Listed Developers](https://github.com/hexonet/java-sdk#readme)
