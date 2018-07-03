@@ -1,4 +1,4 @@
-[![HEXONET](https://www.hexonet.net/assets/imgs/hexonet-blue.png)](https://www.hexonet.net)
+[![HEXONET](https://hexonet.support/file.php/2238DCRNHQXJTTDTMZP0/5a79e2d39d3a9_hexonet.png)](https://www.hexonet.net)
 
 ## Java SDK
 * [Development Guide](https://github.com/hexonet/java-sdk/wiki/Development-Guide)
