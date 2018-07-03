@@ -2,9 +2,11 @@ Please read our [Contributing guide lines](https://github.com/hexonet/java-sdk/b
 
 ## Requirements
 
-Installed [Maven](https://maven.apache.org/) on OS-side.
+* Installed php plus php-xml, php-mbstring, php-xdebug, php-curl, php-intl, graphviz on OS-side.
+* Installed [composer](https://getcomposer.org/download/).
+* Installed [phpDocumentor.phar](https://github.com/phpDocumentor/phpDocumentor2/releases) under /usr/local/bin.
 
-We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for Java Development described [here](https://code.visualstudio.com/docs/languages/java). But if you prefer any other IDE / Editor, it is fine.
+We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for PHP Development described [here](https://code.visualstudio.com/docs/languages/php). But if you prefer any other IDE / Editor, it is fine.
 
 ## Pull Request (PR) Procedure
 * fork our project and create a new branch. Alternative: create a new branch in our project directly.
@@ -19,11 +21,6 @@ We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with inst
 
 The below sections are just for our reference.
 TIA for your PR and thus for your support of this project. As we have further SDKs in other languages, it might take a bit of time to check if we can role out that PR as we want to keep all our SDKs aligned.
-
-## Build current release
-
-Build the JAR package of the current version by `mvn package`. To only build the sources, use `mvn compile`.
-You'll find anything you need in subfolder "target". Read [Maven - Getting started](https://maven.apache.org/guides/getting-started/index.html) for more details.
 
 ## Versioning
 
