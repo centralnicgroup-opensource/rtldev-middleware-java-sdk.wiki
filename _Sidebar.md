@@ -11,4 +11,4 @@
 * [Slack](https://hexonet-sdk.slack.com)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/java-sdk)
 * [Listed Developers](https://github.com/hexonet/java-sdk#readme)
-* [Support Team](https://www.hexonet.net/contact)
+* [Support Team](https://hexonet.support)
