@@ -2,11 +2,9 @@ Please read our [Contributing guide lines](https://github.com/hexonet/java-sdk/b
 
 ## Requirements
 
-* Installed php plus php-xml, php-mbstring, php-xdebug, php-curl, php-intl, graphviz on OS-side.
-* Installed [composer](https://getcomposer.org/download/).
-* Installed [phpDocumentor.phar](https://github.com/phpDocumentor/phpDocumentor2/releases) under /usr/local/bin.
+Installed [Maven](https://maven.apache.org/) on OS-side.
 
-We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for PHP Development described [here](https://code.visualstudio.com/docs/languages/php). But if you prefer any other IDE / Editor, it is fine.
+We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for Java Development described [here](https://code.visualstudio.com/docs/languages/java). But if you prefer any other IDE / Editor, it is fine.
 
 ## Pull Request (PR) Procedure
 * fork our project and create a new branch. Alternative: create a new branch in our project directly.
