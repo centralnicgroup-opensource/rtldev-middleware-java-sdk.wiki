@@ -3,6 +3,6 @@ lot of information, please take your time and read these instructions carefully.
 
 We provide [detailed changes for each release](https://github.com/hexonet/java-sdk/releases).
 Be sure to read the [CONTRIBUTING](https://github.com/hexonet/java-sdk/blob/master/CONTRIBUTING.md)
-guidelines before reporting a new issue or open a pull request (PR).
+guidelines before reporting a new issue or opening a pull request (PR).
 
 If you have any questions about the usage or want to share something, see [here](https://github.com/hexonet/java-sdk/wiki/Contact-Us) how to get in contact with us.
