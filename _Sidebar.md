@@ -8,7 +8,7 @@
 * [Release Notes](https://github.com/hexonet/java-sdk/wiki/Release-Notes)
 
 ### Contact Us
-* [Slack](https://hexonet-sdk.slack.com)
+* [Slack](https://hexonet-sdk.slack.com/messages/CBF4K9E1F)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/java-sdk)
 * [Listed Developers](https://github.com/hexonet/java-sdk#readme)
 * [Support Team](https://hexonet.support)
